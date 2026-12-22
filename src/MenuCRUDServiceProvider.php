@@ -58,6 +58,6 @@ class MenuCRUDServiceProvider extends ServiceProvider
      */
     public function register()
     {
-        $this->setupRoutes($this->app->router);
+        $this->setupRoutes($this->app['router']);
     }
 }
