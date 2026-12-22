@@ -46,5 +46,26 @@
                 "Backpack\\MenuCRUD\\MenuCRUDServiceProvider"
             ]
         }
-    }
+    },
+    "repositories": [{
+        "name": "backpack-pagemanager",
+        "type": "vcs",
+        "url": "https://github.com/mcr-2019/backpack-pagemanager"
+    },{
+        "name": "backpack-crud",
+        "type": "vcs",
+        "url": "https://github.com/mcr-2019/backpack-crud"
+    },{
+        "name": "backpack-base",
+        "type": "vcs",
+        "url": "https://github.com/mcr-2019/backpack-base"
+    }],
+    "config": {
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        }
+    },
+    "minimum-stability": "dev"
 }
